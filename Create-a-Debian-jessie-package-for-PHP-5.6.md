@@ -1,3 +1,6 @@
+You must be root.
+
+```bash
 #!/bin/bash
 #
 # Convert realpath_turbo PECL package to Debian package.
@@ -28,3 +31,4 @@ dpkg-buildpackage -uc -us
 
 lintian --display-info --display-experimental --pedantic --show-overrides ../*.deb
 echo "OK."
+```
